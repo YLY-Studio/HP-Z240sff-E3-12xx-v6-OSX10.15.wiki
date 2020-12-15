@@ -1,4 +1,9 @@
-patching DSDT
+Everytime the HP Z240SFF reboot from OSX, bios will have error post
+
+About RTC , time  "Real-Time Clock Power Loss (005).
+
+I check from some webpage say it need patching DSDT 
+
 Comment: RTC fix to stop Post Error
 
 Find: <47017000 70000108>
